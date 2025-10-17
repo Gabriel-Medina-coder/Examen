@@ -1,0 +1,73 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+.HeadArriba{
+    background-color: #f4f4f9;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-bottom: 30px;
+    padding-top: 30px;
+}
+.contenedor{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background-color: #f4f4f9;
+    padding-bottom: 230px;
+}
+.formulario{
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.2);
+    background-color: white;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    border-radius: 10px;
+    width: 30em;
+    padding: 20px;
+}
+.formulario label{
+    font-size: 1.2em;
+}
+.formulario input{
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    font-size: 1em;
+}
+
+/*Pie de página*/
+.pie-pagina{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding-top: 20px;
+    background-color: #82b38b;
+    height: auto;
+}
+
+/*Boton*/
+.btnEnviar{
+    background-color: #4CAF50;
+    color: white;
+    border: none;
+    padding: 10px;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 1em;
+    box-shadow:  0 0 5px rgba(0, 0, 0, 0.2);
+}
+
+
+/* Mensajes de error y aprobado */
+.error-msg{
+    color: red;
+    font-size: 1em;
+}
+.approved-msg{
+    color: green;
+    font-size: 1em;
+}
